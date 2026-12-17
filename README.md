@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SWETHA8685/Leetcode-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/SWETHA8685/Leetcode-/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/SWETHA8685/Leetcode-/tree/master/0042-trapping-rain-water) |
+| [0148-sort-list](https://github.com/SWETHA8685/Leetcode-/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/SWETHA8685/Leetcode-/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/SWETHA8685/Leetcode-/tree/master/0344-reverse-string) |
 ## Dynamic Programming
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/SWETHA8685/Leetcode-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/SWETHA8685/Leetcode-/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/SWETHA8685/Leetcode-/tree/master/0148-sort-list) |
 ## Linked List
 |  |
 | ------- |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/SWETHA8685/Leetcode-/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/SWETHA8685/Leetcode-/tree/master/0025-reverse-nodes-in-k-group) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/SWETHA8685/Leetcode-/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0148-sort-list](https://github.com/SWETHA8685/Leetcode-/tree/master/0148-sort-list) |
 ## Recursion
 |  |
 | ------- |
@@ -147,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/SWETHA8685/Leetcode-/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/SWETHA8685/Leetcode-/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/SWETHA8685/Leetcode-/tree/master/0018-4sum) |
+| [0148-sort-list](https://github.com/SWETHA8685/Leetcode-/tree/master/0148-sort-list) |
 | [0645-set-mismatch](https://github.com/SWETHA8685/Leetcode-/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SWETHA8685/Leetcode-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
@@ -197,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/SWETHA8685/Leetcode-/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/SWETHA8685/Leetcode-/tree/master/0148-sort-list) |
 ## String Matching
 |  |
 | ------- |
